@@ -22,18 +22,18 @@
 
   * **Code:** 200 <br />
     **Content:** 
-   ```
-    [
-{
-id: 1,
-name: "brick",
-amount: 28
-},
-{
-id: 2,
-name: "plate",
-amount: 475
-}
+   ```json
+[
+	{
+		id: 1,
+		name: "brick",
+		amount: 28
+	},
+	{
+		id: 2,
+		name: "plate",
+		amount: 475
+	}
 ]
    ```
  
