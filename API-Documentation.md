@@ -66,8 +66,8 @@
 
 * **Data Params**
 Content type: json
-* *type* : The type of the resources, can be "brick" or "plate"
-* *amount* : Amount of the resources to be added
+  * *type* : The type of the resources, can be "brick" or "plate"
+  * *amount* : Amount of the resources to be added
 
   **Example:** 
    ```json
