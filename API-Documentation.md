@@ -25,14 +25,14 @@
    ```json
 [
 	{
-		id: 1,
-		name: "brick",
-		amount: 28
+		"id": 1,
+		"name": "brick",
+		"amount": 28
 	},
 	{
-		id: 2,
-		name: "plate",
-		amount: 475
+		"id": 2,
+		"name": "plate",
+		"amount": 475
 	}
 ]
    ```
@@ -136,10 +136,10 @@ Content type: json
     **Content:** 
    ```json
 {
-	id: 1,
-	letter: "a",
-	urlImage: "pictures/a.png",
-	cost: 12
+	"id": 1,
+	"letter": "a",
+	"urlImage": "pictures/a.png",
+	"cost": 12
 }
    ```
  
