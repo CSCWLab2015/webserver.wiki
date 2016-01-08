@@ -83,7 +83,7 @@ Content type: json
     **Content:** 
    ```json
 {
-    message: "Adding 5 plate(s) success"
+    "message": "Adding 5 plate(s) success"
 }
    ```
  
