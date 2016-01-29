@@ -1,4 +1,4 @@
-The server will have a back end, front end and a routing module.
+The server will have a back end, front end and a routing module. It is implemented completely in Javascript with the exception of the routing module.
 
 **Back end:**  will consist of SQL database with information about the number of bricks and number of plates. It will also be responsible for the communication with the router module. The back end gets requests from the front end regarding the letter to be printed, then it checks the database for the needed number of bricks to build such a letter from the database. After that, compare that number to the current number of plates and bricks and whether pass the request to the routing module or return an error to the client advising that there is no enough resources to carry such an operation. Although it is not implemented in the scope of this lab, once an error message is generated the server should be contacting the supplier for additional package of missing components. Handling missing components for the current implementation is done through the front end part.
 
