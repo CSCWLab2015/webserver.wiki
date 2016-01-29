@@ -1,7 +1,9 @@
 Welcome to the web server wiki for the CSCW lab!
 
-The web server will be responsible to handle the communication between the Nxt (devices responsible to communicate with the Lego) and the AR (Augmented Reality) team.
+The lab goal is to create an industry 4.0 system where different clients connect to a website requesting some letters to be printed, this information will be passed later to the Lego Convey belt where they should be printed. Meanwhile, status of the printing process is passed to the AR team which will represent such information in their tool.
 
-The server will be also responsible for getting requests from the clients to print the needed letters, will forward information to the Nxt, follow up with them, checking the current status. While, passing current status information to the AR team whom will use such information for their tool.
+The web server will be responsible for handling the communication between the Nxt (devices responsible to communicate with the Lego) and the AR (Augmented Reality) team.
+
+It will be getting requests from the clients regarding the letters, will forward information to the Nxt, follow up with them regarding current printing status and if there are any errors. On the other side, passing current status information to the AR team whom will use such information for their tool.
 
 This wiki will provide the documentation for the building components of the server, expected output and how to handle requests, in addition to the criteria of passed information between communicating parties.
