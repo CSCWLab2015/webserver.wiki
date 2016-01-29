@@ -3,13 +3,11 @@ Once connected to the server website, an authentication page will appear request
 
 **Credentials**
 
-Username: user
-
+Username: user  
 Password: user
 
 _For admin privileges (ability to add bricks and plates to the database)_
 
-Username: admin
-
+Username: admin  
 Password: admin
 
