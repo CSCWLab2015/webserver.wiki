@@ -2,10 +2,10 @@
 ----
   Returns json data about the number of plates and bricks.
 
-* **URL**: `/resources`
-* **Method:**: `GET`
-*  **URL Params**: None
-* **Data Params**: None
+* **URL:** `/resources`
+* **Method:** `GET`
+*  **URL Params:** None
+* **Data Params:** None
 * **Success Response:**
 
   * **Code:** 200 <br />
@@ -40,18 +40,10 @@
 ----
   Submit the resources based on the Body parameter and return the status of submission.
 
-* **URL**
+* **URL:** `/resources`
 
-  `/resources`
-
-* **Method:**
-
-  `POST`
-  
-*  **URL Params**
-
-  None
-
+* **Method:**`POST`
+*  **URL Params:**None
 * **Data Params**
 Content type: json
   * *type* : The type of the resources, can be "brick" or "plate"
@@ -99,14 +91,9 @@ Content type: json
 ----
   Returns json data about the data of a letter, and calculate the resources needed. Note: It will reduce the number of the resources.
 
-* **URL**
+* **URL:** `/letter/:id`
 
-  `/letter/:id`
-
-* **Method:**
-
-  `GET`
-  
+* **Method:** `GET`
 *  **URL Params**
 
     **Required:**
