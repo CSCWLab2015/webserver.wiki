@@ -4,7 +4,7 @@
 
 * **URL**
 
-  /resources
+  `/resources`
 
 * **Method:**
 
@@ -54,7 +54,7 @@
 
 * **URL**
 
-  /resources
+  `/resources`
 
 * **Method:**
 
@@ -113,7 +113,7 @@ Content type: json
 
 * **URL**
 
-  /letter/:id
+  `/letter/:id`
 
 * **Method:**
 
