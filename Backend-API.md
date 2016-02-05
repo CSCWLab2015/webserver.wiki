@@ -45,7 +45,8 @@
 * **Method:**`POST`
 *  **URL Params:**None
 * **Data Params**
-Content type: json
+
+Content type: `application/json`
   * *type* : The type of the resources, can be "brick" or "plate"
   * *amount* : Amount of the resources to be added
 
