@@ -2,22 +2,10 @@
 ----
   Returns json data about the number of plates and bricks.
 
-* **URL**
-
-  `/resources`
-
-* **Method:**
-
-  `GET`
-  
-*  **URL Params**
-
-  None
-
-* **Data Params**
-
-  None
-
+* **URL**: `/resources`
+* **Method:**: `GET`
+*  **URL Params**: None
+* **Data Params**: None
 * **Success Response:**
 
   * **Code:** 200 <br />
