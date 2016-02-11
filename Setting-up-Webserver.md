@@ -20,14 +20,4 @@ In this guide, we will show you on how to set-up the components of webserver in 
 16. Save the changes and run the `router_windows-amd64.exe` from Command line or Powershell window.
 17. If there is some semaphore timeout or any error at all, try again but wait for at least 15 seconds. If it still failed, try to remove the pair and pair the device again. (make sure to check the COM port again, as it will be assigned differently)
 18. Wait until `Started HTTP Server.` message in the appeared in the command line, and the `router` is ready to serve the `backend`.
-
-The details of authentication for creator of frontend is:
-```
-username: user
-password: user
-```
-The details of authentication for maintainer is:
-```
-username: admin
-password: admin
-```
+19. At this stage, you are pretty much done, and you can check the web interface from `localhost:3000` from your web browser. For Authentication details, please refer to the [Credential page](https://github.com/CSCWLab2015/webserver/wiki/Front-end-authentication-credentials)
