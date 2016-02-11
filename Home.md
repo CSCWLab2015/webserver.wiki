@@ -4,6 +4,7 @@ Quick Navigation:
 * [**Setting up Webserver**](https://github.com/CSCWLab2015/webserver/wiki/Setting-up-Webserver)
 * [**Credentials**](https://github.com/CSCWLab2015/webserver/wiki/Front-end-authentication-credentials)
 * [**RESTful endpoints list**](https://github.com/CSCWLab2015/webserver/wiki/Backend-API)
+* [**Technical Details**]()
 
 The lab goal is to create an industry 4.0 system where different clients connect to a website requesting some letters to be printed, this information will be passed later to the Lego Convey belt where they should be printed. Meanwhile, status of the printing process is passed to the AR team which will represent such information in their tool.
 
