@@ -4,7 +4,7 @@ Quick Navigation:
 * [**Setting up Webserver**](https://github.com/CSCWLab2015/webserver/wiki/Setting-up-Webserver)
 * [**Credentials**](https://github.com/CSCWLab2015/webserver/wiki/Front-end-authentication-credentials)
 * [**RESTful endpoints list**](https://github.com/CSCWLab2015/webserver/wiki/Backend-API)
-* [**Technical Details**]()
+* [**Technical Details**](https://github.com/CSCWLab2015/webserver/wiki/Technical-Details)
 
 The lab goal is to create an industry 4.0 system where different clients connect to a website requesting some letters to be printed, this information will be passed later to the Lego Convey belt where they should be printed. Meanwhile, status of the printing process is passed to the AR team which will represent such information in their tool.
 
@@ -14,7 +14,7 @@ There are three parts in the webserver
 
 1. Frontend: Handle the visualization and interactivity between user and the system
 2. Backend: Handle the logic and also the interface with the bluetooth router module
-3. Router: Handling the communication between the nxt modules, built by nxt team. For more information, please refer to [wiki of nxt](https://github.com/CSCWLab2015/nxt/wiki)
+3. Router: Handling the communication between the nxt modules, built by nxt team. For more information, please refer to [Wiki of NXT](https://github.com/CSCWLab2015/nxt/wiki)
 
 It will be getting requests from the clients regarding the letters, will forward information to the Nxt, follow up with them regarding current printing status and if there are any errors. On the other side, passing current status information to the AR team whom will use such information for their tool.
 
