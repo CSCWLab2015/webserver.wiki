@@ -1,3 +1,5 @@
+As mentioned in the home page, the Webserver are located in the Desktop under `cscw-lego` directory in the given server. However, if it ran on any issues, please refer to the following guide.
+
 In this guide, we will show you on how to set-up the components of webserver in **Windows 10**. To run the webserver, please follow this steps.
 
 1. Make sure to have the latest `npm` and `node` version installed in the computer. And also mysql server is installed and running. ![node-npm](https://raw.githubusercontent.com/CSCWLab2015/webserver/master/backend/res/node-npm.png)
