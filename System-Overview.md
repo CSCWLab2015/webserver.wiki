@@ -1,7 +1,7 @@
 **Usage**
 
 At first, you will go to the login screen, in this screen, you can either log in as *Maintainer* or *User*. *Maintainer* works to check the inventory and fill it as needed, while *User* is the one who request for the letter.
-![Login Screen]()
+![Login Screen](https://raw.githubusercontent.com/CSCWLab2015/webserver/master/backend/res/login.png)
 
 To log in, please refer to the [Credential page](https://github.com/CSCWLab2015/webserver/wiki/Front-end-authentication-credentials)
 
