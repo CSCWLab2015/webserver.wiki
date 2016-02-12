@@ -14,7 +14,7 @@ There are three parts in the webserver
 
 1. Frontend: Handle the visualization and interactivity between user and the system
 2. Backend: Handle the logic and also the interface with the bluetooth router module
-3. Router: Handling the communication between the nxt modules, built by nxt team. For more information, please refer to [Wiki of NXT](https://github.com/CSCWLab2015/nxt/wiki)
+3. Router: Handle the communication between the nxt modules, built by nxt team. For more information, please refer to [Wiki of NXT](https://github.com/CSCWLab2015/nxt/wiki)
 
 It will be getting requests from the clients regarding the letters, will forward information to the Nxt, follow up with them regarding current printing status and if there are any errors. On the other side, passing current status information to the AR team whom will use such information for their tool.
 
