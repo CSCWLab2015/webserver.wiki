@@ -1,4 +1,4 @@
-Welcome to the web server wiki for the CSCW lab! The weserver components are located in the Desktop under `cscw-lego` directory in the given server. 
+Welcome to the web server wiki for the CSCW lab! The weserver components are located in the `Desktop` under `cscw-lego` directory in the given server, if it run on any issues, please use the specification in setting up guide.
 
 Quick Navigation:
 * [**Setting up Webserver**](https://github.com/CSCWLab2015/webserver/wiki/Setting-up-Webserver)
